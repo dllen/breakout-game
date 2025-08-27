@@ -1,8 +1,15 @@
 [package]
 name = "breakout-game"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
+authors = ["Breakout Game Developer"]
+description = "A modern 3D Breakout game built with Bevy engine featuring advanced graphics and power-up system"
+license = "MIT"
+repository = "https://github.com/your-username/breakout-game"
+keywords = ["game", "breakout", "bevy", "3d", "arcade"]
+categories = ["games"]
+readme = "README.md"
 
 [dependencies]
-bevy = "0.12"
+bevy = "0.12.0"
 rand = "0.8"
