@@ -1,0 +1,8 @@
+# Compiled output
+/target
+
+# Rust backup files
+*.rs.bk
+
+# OS generated files
+.DS_Store
